@@ -45,3 +45,7 @@ A lightweight user interface is provided to:
 - **NOW — News on the Web** (English‑Corpora.org).  
   We sampled two files from the NOW corpus (web news, 2010–present) and computed each speller’s acceptance rate—the percentage of tokens classified as “correctly spelled.”
   Corpus page: [english‑corpora.org/now](https://www.english-corpora.org/now/)· Overview & sizes across corpora (NOW listed as a multi‑billion‑word news corpus): [english‑corpora.org](https://www.english-corpora.org/) 
+
+**Repository guide & replication**
+
+This repository contains a single Jupyter notebook with the full code for data preparation, model training, and benchmarking. All input files used in the analysis are already included in the repo, and the finished **lexicons** are provided as plain `.txt` files where **each word is on a new line** (`correct_vocab.txt` and `typo_lexicon.txt`). To **replicate** the results, keep the **folder structure and file paths exactly as uploaded** (do not move or rename files); then open the notebook and run all cells from top to bottom. The code will read the bundled files directly from their paths and produce the same figures and metrics.
