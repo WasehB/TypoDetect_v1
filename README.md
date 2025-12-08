@@ -15,18 +15,12 @@ The goal is a **lightweight, dictionary‑assisted spelling validator** that **g
 - **Trained & validated model** with standard metrics: accuracy, precision, recall, and F1‑score.
 - **Comparative benchmarking** against existing spelling tools (e.g., dictionary‑based correctors).
 - **Interactive user interface**:
-  - check whether a word is **correctly spelled** using the ML detector, and
+  - check whether a word is **correctly spelled** using the ML detector
   - return up to *k* **suggestions** ranked by **Nearest Neighbors (cosine)** over TF‑IDF vectors of the correct‑word lexicon.
 
 ## Scope & Non‑Goals
 - Scope: single‑token **typographical** error detection and suggestion.
 - Out of scope: grammar checking, semantic validity,
-
-## Interactive UI — Word Check & Suggestions (Cosine NN)
-
-A lightweight user interface is provided to:
-1) **Check** whether a single English token is **correctly spelled** (TypoDetect ML detector).
-2) If **misspelled**, **suggest** up to *k* candidate corrections using **Nearest Neighbors (cosine)** over TF‑IDF vectors of the correct‑word lexicon.
 
 ## Data used
 
