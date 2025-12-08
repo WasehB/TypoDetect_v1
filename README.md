@@ -1,7 +1,7 @@
 
 # TypoDetect
 
-TypoDetect is a project for the **UT Introduction to Data Science (LTAT.02.002)** course, Fall 2025.
+TypoDetect is a project for the **UT Introduction to Data Science (LTAT.02.002)** course, Fall 2025. Author: Waseh Basit, Project ID: G3.
 
 ## Description
 TypoDetect develops a machine‑learning model that predicts whether a given **English token** is spelled correctly, focusing **exclusively on typographical errors** (not grammar, semantics, morphology, or syntax). The approach uses a labelled dataset of correct and incorrect words with standard preprocessing (normalisation, tokenisation).
