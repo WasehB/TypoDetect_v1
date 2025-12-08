@@ -3,6 +3,7 @@
 
 TypoDetect is a project for the **UT Introduction to Data Science (LTAT.02.002)** course, Fall 2025. Author: Waseh Basit, Project ID: G3.
 
+
 ## Description
 TypoDetect develops a machine‑learning model that predicts whether a given **English token** is spelled correctly, focusing **exclusively on typographical errors** (not grammar, semantics, morphology, or syntax). The approach uses a labelled dataset of correct and incorrect words with standard preprocessing (normalisation, tokenisation).
 
@@ -40,3 +41,7 @@ A lightweight user interface is provided to:
 
 - **Held‑out validation/benchmark:** **Mistake‑to‑Meaning** (ProCreations, Hugging Face) – synthetic misspellings and corrections, used to test generalisation (≈56% of tokens in our validation were unseen in training).  
   *Dataset card:* [ProCreations/Mistake‑To‑Meaning](https://huggingface.co/datasets/ProCreations/Mistake-To-Meaning)
+
+- **NOW — News on the Web** (English‑Corpora.org).  
+  We sampled two files from the NOW corpus (web news, 2010–present) and computed each speller’s acceptance rate—the percentage of tokens classified as “correctly spelled.”
+  Corpus page: [english‑corpora.org/now](https://www.english-corpora.org/now/)· Overview & sizes across corpora (NOW listed as a multi‑billion‑word news corpus): [english‑corpora.org](https://www.english-corpora.org/) 
